@@ -1,5 +1,22 @@
 ## **1. Add manifest file**
 
-* add `manifest.json` to the folder that contains `index.html`
+* Add a new file called `manifest.json` to your project.
 
-Welcome to the AddManifestDemo wiki!
+* Add the following to the `manifest.json`
+>
+    {
+      "short_name": "",
+      "name": "",
+      "icons": [
+        {
+           "src":"",
+           "sizes": "",
+           "type": ""
+        }
+      ],
+      "start_url": ""
+      "background_color": "",
+      "Theme_color": "",
+      "display": "standalone"
+    }
+>
