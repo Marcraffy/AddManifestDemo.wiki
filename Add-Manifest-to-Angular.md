@@ -47,3 +47,6 @@
 * `name` and `short-name`: These should have the name of your application 
     * `short-name` is a shorter version of the name for display purposes, for more info: https://developer.chrome.com/apps/manifest/name 
 
+* `name` and `short-name`: These should have the name of your application 
+    * `short-name` is a shorter version of the name for display purposes, for more info: https://developer.chrome.com/apps/manifest/name 
+
